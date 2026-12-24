@@ -85,7 +85,8 @@ CTF / Lab Development
 | 🕵️ **SilentSniffer**         | Passive network reconnaissance research using Scapy                      | Network Security  |
 | 🧨 **GhostAccess**            | Controlled privilege-escalation and post-exploitation research           | Windows Security  |
 | ⌨️ **Python Keylogger Lab**   | Windows keyboard-event API and endpoint telemetry research               | Windows Internals |
-| 🧬 **STAGING_TECHNIQUES**     | Research into Windows retrieval, memory allocation and staging concepts  | Malware Research  |
+| 🧬 **STAGING_TECHNIQUES     | Research into Windows retrieval, memory allocation and staging concepts  | Malware Research  |
+| 📄 **oscp-report-generator** | Fill the official OSCP Exam Report template from YAML evidence            | Authorized exam reporting |**     | Research into Windows retrieval, memory allocation and staging concepts  | Malware Research  |
 
 ---
 
